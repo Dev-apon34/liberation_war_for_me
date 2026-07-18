@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Shomoyer Shakkhi — Bangladesh 1971 Liberation War Archive</title>
+<meta name="description" content="Nine months. One nation. Countless heroes.. Documents, testimonies and photographs from the 1971 Bangladesh Liberation War."/>
+<meta name="keywords" content="Bangladesh, 1971, Liberation War, Muktijuddho, Mukti Bahini, Sheikh Mujib, archive, history"/>
+<meta property="og:title" content="Shomoyer Shakkhi"/>
+<meta property="og:description" content="Nine months. One nation. Countless heroes."/>
+<meta property="og:type" content="website"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Karla:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="assets/styles.css"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Shomoyer Shakkhi","description":"Nine months. One nation. Countless heroes.","inLanguage":"en"}</script>
+</head>
+<body>
+<nav class="top">
+  <div class="brand">Shomoyer Shakkhi</div>
+  <ul><li><a href="#about">Introduction</a></li><li><a href="#documents">Documents</a></li><li><a href="#interviews">Firsthand Accounts</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Reach Us</a></li></ul>
+</nav>
+
+<section class="hero B" id="home">
+      <div class="container" style="display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center;">
+        <div>
+          <div class="flag-strip" style="width:80px;margin-bottom:20px;"><div class="g"></div><div class="r"></div></div>
+          <h1>Shomoyer Shakkhi</h1>
+          <p class="lead">Nine months. One nation. Countless heroes..</p>
+          <p style="margin-top:22px;"><a class="btn" href="#documents">Read Documents</a></p>
+        </div>
+        <img src="assets/img/museum.jpg" alt="Liberation War Museum" style="width:100%;border:1px solid var(--border);"/>
+      </div>
+      <div class="container"><div class="stats"><div class="stat"><b>266</b><span>Days of Struggle</span></div><div class="stat"><b>3,000,000</b><span>Lives Lost</span></div><div class="stat"><b>400,000</b><span>Women Assaulted</span></div><div class="stat"><b>10,000,000</b><span>Displaced</span></div></div></div>
+    </section>
+<section id="about">
+      <div class="container">
+        <h2>Introduction</h2>
+        <div class="grid cols-2" style="margin-top:24px;">
+          <div>
+            <p>The Bangladesh Liberation War of 1971 was a revolutionary armed conflict lasting nine months, triggered by the systematic denial of political rights to the Bengali-speaking majority of East Pakistan. On the night of 25 March 1971, the Pakistan Army launched Operation Searchlight — mass killings, arrests and the arson of Dhaka University.</p>
+            <p>The war ended on 16 December 1971 with the surrender of 93,000 Pakistani troops in Dhaka, birthing the sovereign state of Bangladesh. This archive collects documents, testimonies and photographs from those nine months.</p>
+          </div>
+          <div>
+            <img src="assets/img/surrender.jpg" alt="Instrument of Surrender, 16 Dec 1971" style="width:100%;border:1px solid var(--border);"/>
+            <p style="text-align:center;font-size:.85rem;color:var(--muted);margin-top:6px;">Instrument of Surrender, 16 Dec 1971</p>
+          </div>
+        </div>
+      </div>
+    </section>
+<section id="documents">
+      <div class="container">
+        <h2>Documents</h2>
+        <p style="color:var(--muted);">Primary-source records — proclamations, treaties, diplomatic cables and speeches from 1971.</p>
+        <div class="filters" id="doc-filters"><button class="active" data-filter="all">All</button><button data-filter="Broadcast">Broadcast</button><button data-filter="Government Document">Government Document</button><button data-filter="Military Report">Military Report</button><button data-filter="Proclamation">Proclamation</button><button data-filter="Treaty">Treaty</button></div>
+        <div class="grid cols-2" id="doc-grid"><div class="card" data-type="Military Report"><span class="tag">Military Report</span><h5 style="margin-top:14px;">Operation Searchlight Report</h5><div class="meta">25 Mar 1971</div><p>The Pakistan Army crackdown on Dhaka that triggered the Liberation War.</p><button class="btn ghost" onclick="openDoc('Operation Searchlight Report','25 Mar 1971','The Pakistan Army crackdown on Dhaka that triggered the Liberation War.')">View details</button></div><div class="card" data-type="Broadcast"><span class="tag">Broadcast</span><h5 style="margin-top:14px;">Kalurghat Radio Announcement</h5><div class="meta">27 Mar 1971</div><p>Major Zia's radio proclamation of independence on behalf of Sheikh Mujibur Rahman.</p><button class="btn ghost" onclick="openDoc('Kalurghat Radio Announcement','27 Mar 1971','Major Zia\'s radio proclamation of independence on behalf of Sheikh Mujibur Rahman.')">View details</button></div><div class="card" data-type="Government Document"><span class="tag">Government Document</span><h5 style="margin-top:14px;">Mujibnagar Government Charter</h5><div class="meta">17 Apr 1971</div><p>Formal constitution of the Provisional Government of Bangladesh in exile.</p><button class="btn ghost" onclick="openDoc('Mujibnagar Government Charter','17 Apr 1971','Formal constitution of the Provisional Government of Bangladesh in exile.')">View details</button></div><div class="card" data-type="Treaty"><span class="tag">Treaty</span><h5 style="margin-top:14px;">Instrument of Surrender</h5><div class="meta">16 Dec 1971</div><p>Signed at Ramna Race Course — Lt. Gen. Niazi surrenders to Lt. Gen. Aurora and Gen. Osmani's forces.</p><button class="btn ghost" onclick="openDoc('Instrument of Surrender','16 Dec 1971','Signed at Ramna Race Course — Lt. Gen. Niazi surrenders to Lt. Gen. Aurora and Gen. Osmani\'s forces.')">View details</button></div><div class="card" data-type="Proclamation"><span class="tag">Proclamation</span><h5 style="margin-top:14px;">Proclamation of Independence</h5><div class="meta">10 Apr 1971</div><p>Adopted at Mujibnagar; retroactively declared independence effective 26 March 1971.</p><button class="btn ghost" onclick="openDoc('Proclamation of Independence','10 Apr 1971','Adopted at Mujibnagar; retroactively declared independence effective 26 March 1971.')">View details</button></div></div>
+      </div>
+    </section>
+<section id="interviews">
+      <div class="container">
+        <h2>Firsthand Accounts</h2>
+        <p style="color:var(--muted);">Voices of freedom fighters, political leaders and journalists who witnessed 1971.</p>
+        <div class="video-frame"><iframe src="https://www.youtube.com/embed/DeSM3_FFdVM" title="Bangladesh War of Independence — ITN Frontline (35 min)" allowfullscreen></iframe></div>
+        <p style="text-align:center;font-size:.9rem;color:var(--muted);margin-top:-8px;"><b>Featured:</b> Bangladesh War of Independence — ITN Frontline (35 min)</p>
+        <div class="grid cols-2" style="margin-top:30px;"><div class="interview">
+          <img src="assets/img/mujib.jpg" alt="Sheikh Mujibur Rahman" class="portrait"/>
+          <h5>Sheikh Mujibur Rahman</h5>
+          <div class="bio"><b>Role:</b> Father of the Nation</div>
+          <div class="bio"><b>Born:</b> 17 Mar 1920 · <b>Died:</b> 15 Aug 1975</div>
+          <div class="bio"><b>Recorded:</b> 7 Mar 1971 · <b>Duration:</b> ~19 min</div>
+          <p style="clear:both;padding-top:8px;">Historic Ramna Race Course address calling Bengalis to prepare for the struggle for independence.</p>
+          <audio controls style="width:100%;margin-bottom:10px;"><source src="" type="audio/mpeg"/>Audio not available in this build.</audio>
+          <button class="btn" onclick="openVid('J9vUulq4tZI','Sheikh Mujibur Rahman — Interview')">Watch Interview</button>
+        </div><div class="interview">
+          <img src="assets/img/mujib-custody.jpg" alt="Anthony Mascarenhas" class="portrait"/>
+          <h5>Anthony Mascarenhas</h5>
+          <div class="bio"><b>Role:</b> Journalist, The Sunday Times</div>
+          <div class="bio"><b>Born:</b> 10 Jul 1928 · <b>Died:</b> 3 Dec 1986</div>
+          <div class="bio"><b>Recorded:</b> 13 Jun 1971 · <b>Duration:</b> ~15 min</div>
+          <p style="clear:both;padding-top:8px;">'Genocide' report exposing Pakistani atrocities to the world.</p>
+          <audio controls style="width:100%;margin-bottom:10px;"><source src="" type="audio/mpeg"/>Audio not available in this build.</audio>
+          <button class="btn" onclick="openVid('DeSM3_FFdVM','Anthony Mascarenhas — Interview')">Watch Interview</button>
+        </div><div class="interview">
+          <img src="assets/img/mujibnagar.jpg" alt="Syed Nazrul Islam" class="portrait"/>
+          <h5>Syed Nazrul Islam</h5>
+          <div class="bio"><b>Role:</b> Acting President, Mujibnagar Govt.</div>
+          <div class="bio"><b>Born:</b> 1925 · <b>Died:</b> 3 Nov 1975</div>
+          <div class="bio"><b>Recorded:</b> 17 Apr 1971 · <b>Duration:</b> ~12 min</div>
+          <p style="clear:both;padding-top:8px;">Sworn in as Acting President at the Mujibnagar oath-taking ceremony.</p>
+          <audio controls style="width:100%;margin-bottom:10px;"><source src="" type="audio/mpeg"/>Audio not available in this build.</audio>
+          <button class="btn" onclick="openVid('DeSM3_FFdVM','Syed Nazrul Islam — Interview')">Watch Interview</button>
+        </div><div class="interview">
+          <img src="assets/img/tajuddin.jpg" alt="Tajuddin Ahmad" class="portrait"/>
+          <h5>Tajuddin Ahmad</h5>
+          <div class="bio"><b>Role:</b> First Prime Minister of Bangladesh</div>
+          <div class="bio"><b>Born:</b> 23 Jul 1925 · <b>Died:</b> 3 Nov 1975</div>
+          <div class="bio"><b>Recorded:</b> 1971 · <b>Duration:</b> ~25 min</div>
+          <p style="clear:both;padding-top:8px;">Formed the Mujibnagar Government-in-exile and led wartime diplomacy from Calcutta.</p>
+          <audio controls style="width:100%;margin-bottom:10px;"><source src="" type="audio/mpeg"/>Audio not available in this build.</audio>
+          <button class="btn" onclick="openVid('DeSM3_FFdVM','Tajuddin Ahmad — Interview')">Watch Interview</button>
+        </div></div>
+      </div>
+    </section>
+<section id="gallery">
+      <div class="container">
+        <h2>Gallery</h2>
+        <p style="color:var(--muted);">Photographs from the Liberation War — click any image to view in full size.</p>
+        <div class="filters" id="gal-filters"><button class="active" data-filter="all">All</button><button data-filter="Events">Events</button><button data-filter="People">People</button><button data-filter="Places">Places</button></div>
+        <div class="gallery" id="gal-grid"><figure data-cat="Places" onclick="openImg('assets/img/museum.jpg','Liberation War Museum')"><img src="assets/img/museum.jpg" alt="Liberation War Museum" loading="lazy"/><figcaption>Liberation War Museum</figcaption></figure><figure data-cat="Events" onclick="openImg('assets/img/surrender.jpg','Instrument of Surrender, 16 Dec 1971')"><img src="assets/img/surrender.jpg" alt="Instrument of Surrender, 16 Dec 1971" loading="lazy"/><figcaption>Instrument of Surrender, 16 Dec 1971</figcaption></figure><figure data-cat="People" onclick="openImg('assets/img/mujib.jpg','Sheikh Mujibur Rahman')"><img src="assets/img/mujib.jpg" alt="Sheikh Mujibur Rahman" loading="lazy"/><figcaption>Sheikh Mujibur Rahman</figcaption></figure><figure data-cat="People" onclick="openImg('assets/img/mujib-custody.jpg','Mujib in Pakistani custody')"><img src="assets/img/mujib-custody.jpg" alt="Mujib in Pakistani custody" loading="lazy"/><figcaption>Mujib in Pakistani custody</figcaption></figure><figure data-cat="People" onclick="openImg('assets/img/mujib-1950.jpg','Young Mujib, 1950')"><img src="assets/img/mujib-1950.jpg" alt="Young Mujib, 1950" loading="lazy"/><figcaption>Young Mujib, 1950</figcaption></figure><figure data-cat="People" onclick="openImg('assets/img/taramon.jpg','Taramon Bibi')"><img src="assets/img/taramon.jpg" alt="Taramon Bibi" loading="lazy"/><figcaption>Taramon Bibi</figcaption></figure><figure data-cat="People" onclick="openImg('assets/img/zia.jpg','Major Ziaur Rahman')"><img src="assets/img/zia.jpg" alt="Major Ziaur Rahman" loading="lazy"/><figcaption>Major Ziaur Rahman</figcaption></figure><figure data-cat="Events" onclick="openImg('assets/img/mujibnagar.jpg','Mujibnagar oath-taking')"><img src="assets/img/mujibnagar.jpg" alt="Mujibnagar oath-taking" loading="lazy"/><figcaption>Mujibnagar oath-taking</figcaption></figure><figure data-cat="Events" onclick="openImg('assets/img/war-map.png','War-movements map')"><img src="assets/img/war-map.png" alt="War-movements map" loading="lazy"/><figcaption>War-movements map</figcaption></figure><figure data-cat="People" onclick="openImg('assets/img/tajuddin.jpg','Tajuddin Ahmad')"><img src="assets/img/tajuddin.jpg" alt="Tajuddin Ahmad" loading="lazy"/><figcaption>Tajuddin Ahmad</figcaption></figure><figure data-cat="People" onclick="openImg('assets/img/osmani.jpg','General M. A. G. Osmani')"><img src="assets/img/osmani.jpg" alt="General M. A. G. Osmani" loading="lazy"/><figcaption>General M. A. G. Osmani</figcaption></figure><figure data-cat="Places" onclick="openImg('assets/img/smriti-soudho.jpg','Jatiyo Smriti Soudho')"><img src="assets/img/smriti-soudho.jpg" alt="Jatiyo Smriti Soudho" loading="lazy"/><figcaption>Jatiyo Smriti Soudho</figcaption></figure></div>
+      </div>
+    </section>
+<section id="contact">
+      <div class="container">
+        <h2>Reach Us</h2>
+        <div class="grid cols-2">
+          <div>
+            <p>Contribute a document, submit an oral history, or reach out to the archive team.</p>
+            <p><b>Email:</b> archive@shomoyer_shakkhi.org<br/><b>Address:</b> Liberation War Museum, Segunbagicha, Dhaka<br/><b>Phone:</b> +880 2 955 9091</p>
+          </div>
+          <form onsubmit="event.preventDefault(); alert('Thank you — this is a static demo archive.');">
+            <label>Full name<input required/></label>
+            <label>Email<input type="email" required/></label>
+            <label>Subject<select><option>General inquiry</option><option>Contribute a document</option><option>Submit an oral history</option><option>Research collaboration</option></select></label>
+            <label>Message<textarea required></textarea></label>
+            <button type="submit" class="btn" style="margin-top:16px;">Send message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+<footer>
+  <div class="flag-strip" style="max-width:120px;margin:0 auto 14px;"><div class="g"></div><div class="r"></div></div>
+  <p>&copy; 1971 – Shomoyer Shakkhi. A student-curated archive of the Bangladesh Liberation War.<br/>
+  In memory of the three million martyrs and the birth of Bangladesh on 16 December 1971.</p>
+</footer>
+
+<div class="modal-back" id="modal">
+  <div class="modal-card">
+    <button class="close" onclick="closeModal()">&times;</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<script>
+function openModal(html){document.getElementById('modal-body').innerHTML=html;document.getElementById('modal').classList.add('open');}
+function closeModal(){document.getElementById('modal').classList.remove('open');document.getElementById('modal-body').innerHTML='';}
+function openDoc(t,d,desc){openModal('<h3>'+t+'</h3><p style="color:var(--muted)">'+d+'</p><p>'+desc+'</p>');}
+function openVid(vid,title){if(!vid){openModal('<h3>'+title+'</h3><p>Video not yet available in this build.</p>');return;}openModal('<h3>'+title+'</h3><div class="video-frame"><iframe src="https://www.youtube.com/embed/'+vid+'" allowfullscreen></iframe></div>');}
+function openImg(src,cap){openModal('<h3>'+cap+'</h3><div style="margin:10px 0;display:flex;gap:8px;flex-wrap:wrap;align-items:center;"><button class="btn ghost" onclick="zoomImg(-0.25)">− Zoom out</button><button class="btn ghost" onclick="zoomImg(0.25)">+ Zoom in</button><button class="btn ghost" onclick="zoomImg(0)">Reset</button><a class="btn" href="'+src+'" download>Download</a></div><div style="overflow:auto;max-height:70vh;border:1px solid var(--border);background:#000;"><img id="zoomImgEl" src="'+src+'" style="display:block;width:100%;transition:transform .2s;transform-origin:top left;"/></div>');window._zoom=1;}
+function zoomImg(delta){var el=document.getElementById('zoomImgEl');if(!el)return;window._zoom=delta===0?1:Math.max(0.25,Math.min(5,(window._zoom||1)+delta));el.style.transform='scale('+window._zoom+')';el.style.width=(100*window._zoom)+'%';}
+document.getElementById('modal').addEventListener('click',function(e){if(e.target===this)closeModal();});
+
+document.getElementById('doc-filters').addEventListener('click',function(e){
+  if(e.target.tagName!=='BUTTON')return;
+  this.querySelectorAll('button').forEach(b=>b.classList.remove('active'));
+  e.target.classList.add('active');
+  var f=e.target.dataset.filter;
+  document.querySelectorAll('#doc-grid .card').forEach(c=>{c.style.display=(f==='all'||c.dataset.type===f)?'':'none';});
+});
+document.getElementById('gal-filters').addEventListener('click',function(e){
+  if(e.target.tagName!=='BUTTON')return;
+  this.querySelectorAll('button').forEach(b=>b.classList.remove('active'));
+  e.target.classList.add('active');
+  var f=e.target.dataset.filter;
+  document.querySelectorAll('#gal-grid figure').forEach(c=>{c.style.display=(f==='all'||c.dataset.cat===f)?'':'none';});
+});
+</script>
+</body>
+</html>
